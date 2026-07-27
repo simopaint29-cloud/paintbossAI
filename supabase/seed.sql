@@ -1,0 +1,3 @@
+-- Après création de votre premier utilisateur dans Authentication > Users,
+-- remplacez l'UUID et exécutez cette commande pour le rendre propriétaire.
+-- update public.profiles set role='owner', full_name='Nom du propriétaire' where id='UUID_UTILISATEUR';
